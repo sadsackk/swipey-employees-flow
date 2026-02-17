@@ -1,0 +1,3 @@
+email,lastDay,reasonCode,deviceReturnStatus,transferToEmail,approved
+john.doe@swipey.com,2026-02-28,resignation,returned,mike.mike@swipey.com,true
+alice.smith@swipey.com,2026-03-15,end_of_contract,pending,alex.mor@swipey.com,true

@@ -1,0 +1,4 @@
+firstName,lastName,personalEmail,startDate,department,role,managerEmail,location,needsSlack,needsClickUp,needsGitHub
+John,Doe,john.d@gmail.com,2026-25-02,IT,DevOps,mike.mike@swipey.com,Remote,true,true,true
+Alice,Smith,alice.s@yahoo.com,2026-30-02,HR,Recruiter,alex.mor@swipey.com,Cyprus,true,false,false
+Mike,Murray,mike.m@gmail.com,2026-02-03,Marketing,Designer,anton.santos@swipey.com,Cyprus,true,true,false
